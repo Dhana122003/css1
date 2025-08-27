@@ -1,0 +1,98 @@
+
+.main{
+    position: relative;
+    width: 300px;
+}
+.parent-container{
+    /* display: inline-block; */
+    /* border: 2px soild green ;     */
+    /* height: 300px;
+    width: 300px; */
+}
+.sub-container{
+/* display: inline-block; */
+ /* border: 2px solid yellow; */
+ /* height: 300px; */
+ /* width: 300px; */
+position: relative;
+}
+.sub-container-1{
+    position: relative;
+}
+img{
+    
+    width: 100%;
+}
+.child-1{
+    display: inline-block;
+    width: 300px;
+}
+.child-2{
+display: inline-block;
+width: 300px;
+}
+.child-3{
+display: inline-block;
+width: 300px;
+}
+.child-4{
+display: inline-block;
+width: 300px;
+}
+.child-5{
+    display: inline-block;
+    width: 300px;
+}
+.child-6{
+display: inline-block;
+width: 300px;
+}
+.child-7{
+display: inline-block;
+width: 300px;
+}
+.child-8{
+display: inline-block;
+width: 300px;
+}
+h3{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 0px;
+}
+h4{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    position: absolute;
+    top: 0px;
+    margin: 50px;
+} 
+.main-1{
+position: relative;
+}
+.subclass-1{
+display: inline-block;
+width: 300px;
+
+}
+.subclass-2{
+display: inline-block;
+width: 300px;
+
+}.subclass-3{
+display: inline-block;
+width: 300px;
+
+}.subclass-4{
+display: inline-block;
+width: 300px;
+
+}
+.main-2{
+    position: relative;
+    width: 500px;
+}
